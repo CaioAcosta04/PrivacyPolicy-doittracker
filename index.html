@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Política de Privacidade - DoIt Tracker</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header>
+    <h1>DoIt Tracker</h1>
+    <p class="subtitle">Política de Privacidade</p>
+  </header>
+
+  <main>
+    <p class="last-update">Última atualização: Fevereiro de 2026</p>
+
+    <section>
+      <h2>1. Introdução</h2>
+      <p>
+        Esta Política de Privacidade descreve como o DoIt Tracker coleta, usa, armazena e protege
+        as informações dos usuários, em conformidade com a LGPD (Lei Geral de Proteção de Dados)
+        e o GDPR (Regulamento Geral sobre a Proteção de Dados). Ao utilizar nosso aplicativo,
+        você concorda com os termos aqui descritos.
+      </p>
+    </section>
+
+    <section>
+      <h2>2. Dados que Coletamos</h2>
+      <p>Coletamos as seguintes categorias de dados:</p>
+      <ul>
+        <li><strong>Dados de cadastro e autenticação:</strong> nome, e-mail, data de nascimento e senha (esta apenas para autenticação, sem armazenamento em texto claro). O Firebase Authentication gera um identificador único (UID) vinculado à sua conta.</li>
+        <li><strong>Dados do perfil e do serviço:</strong> hábitos (título, descrição, grupo, recorrência semanal, conclusão), grupos de hábitos (nome e cor), datas em que você marcou hábitos como realizados (incluindo cor de destaque), sequências de dias consecutivos (streaks), plano (free ou pro) e contadores de uso (hábitos concluídos, número de grupos).</li>
+        <li><strong>Preferências no dispositivo:</strong> preferências de notificações (lembretes ativados ou não, horário e dias da semana dos lembretes, notificações motivacionais), indicação de que o tutorial foi visto e etapa do onboarding — armazenados apenas no seu aparelho.</li>
+        <li><strong>Dados técnicos:</strong> identificadores e configurações necessários para autenticação e sincronização (por exemplo, para persistência de sessão no dispositivo). O app pode utilizar configuração opcional de medição (Firebase/Google) para análise de uso; anúncios são solicitados com opção de não personalização.</li>
+      </ul>
+    </section>
+
+    <section>
+      <h2>3. Finalidade do Tratamento (Por que Coletamos)</h2>
+      <p>Utilizamos os dados para:</p>
+      <ul>
+        <li><strong>Prestação do serviço:</strong> criar e gerenciar sua conta, sincronizar seus hábitos e progresso entre dispositivo e nossos servidores, exibir lembretes e notificações conforme suas preferências.</li>
+        <li><strong>Melhoria da experiência:</strong> calcular streaks, estatísticas e conquistas; não repetir o tutorial desnecessariamente; adaptar o conteúdo do app ao seu uso.</li>
+        <li><strong>Comunicação e suporte:</strong> responder solicitações de suporte e, quando aplicável, enviar informações sobre o serviço (respeitando suas preferências).</li>
+        <li><strong>Análise e anúncios:</strong> quando habilitado, análise de uso para melhorar o produto; exibição de anúncios (com opção de anúncios não personalizados).</li>
+      </ul>
+    </section>
+
+    <section>
+      <h2>4. Onde os Dados São Armazenados</h2>
+      <ul>
+        <li><strong>No seu dispositivo (armazenamento local):</strong> sessão de autenticação (Firebase com persistência em AsyncStorage), preferências de notificações, status do tutorial e do onboarding, e IDs das notificações agendadas. Esses dados permanecem no aparelho até você desinstalar o app ou alterar as preferências.</li>
+        <li><strong>Em nossos servidores / serviços em nuvem:</strong> dados de perfil (nome, e-mail, data de nascimento, hábitos, grupos, datas marcadas, streaks, plano etc.) são enviados e armazenados em nossa API de backend (banco de dados) para sincronização e backup. A autenticação é processada pelos serviços do Firebase (Google). Dados de perfil estendido podem ser obtidos via API de perfil (ex.: api.doit-tracker.dev), quando em uso.</li>
+      </ul>
+      <p>Não vendemos seus dados. O armazenamento em servidores tem como finalidade exclusiva a operação do DoIt Tracker (sincronização, recuperação de conta e melhoria do serviço).</p>
+    </section>
+
+    <section>
+      <h2>5. Compartilhamento com Terceiros</h2>
+      <p>Compartilhamos dados apenas na medida necessária para o funcionamento do app:</p>
+      <ul>
+        <li><strong>Firebase (Google):</strong> autenticação (criação de conta, login, recuperação de senha). Quando configurado, o projeto pode utilizar Firebase Analytics (medição de uso); os dados são tratados conforme a política do Google.</li>
+        <li><strong>Google AdMob:</strong> exibição de anúncios interstitiais. O app solicita anúncios com <em>requestNonPersonalizedAdsOnly</em>, reduzindo o uso de dados para personalização de anúncios.</li>
+        <li><strong>Expo (notificações):</strong> o agendamento de lembretes e notificações motivacionais é feito localmente via Expo Notifications; as preferências de notificação ficam apenas no seu dispositivo.</li>
+      </ul>
+      <p>Não vendemos nem alugamos seus dados pessoais. Podemos divulgar dados se exigido por lei ou ordem judicial, ou para proteger direitos e segurança do serviço.</p>
+    </section>
+
+    <section>
+      <h2>6. Como Solicitar a Exclusão dos Seus Dados</h2>
+      <p>
+        Você pode solicitar a exclusão da sua conta e dos dados associados a qualquer momento.
+        O aplicativo não oferece, no momento, um botão de “excluir conta” dentro das configurações;
+        portanto, a exclusão é feita mediante solicitação direta ao nosso time.
+      </p>
+      <p>
+        Para solicitar a exclusão, envie um e-mail para <strong><a href="mailto:caioacosta4@gmail.com">caioacosta4@gmail.com</a></strong>
+        informando o endereço de e-mail da conta que deseja excluir. Em até 30 (trinta) dias úteis,
+        removeremos seus dados dos nossos servidores (incluindo perfil, hábitos e histórico).
+        A autenticação na conta será encerrada; dados que existirem apenas no seu dispositivo
+        (por exemplo, preferências locais) permanecerão até você desinstalar o app.
+      </p>
+    </section>
+
+    <section>
+      <h2>7. Contato</h2>
+      <p>
+        Para dúvidas, pedidos de acesso ou correção de dados, portabilidade, revogação de
+        consentimento ou qualquer assunto relacionado a esta política e à privacidade, entre em contato pelo e-mail:
+      </p>
+      <p class="contact-email"><strong><a href="mailto:caioacosta4@gmail.com">caioacosta4@gmail.com</a></strong></p>
+    </section>
+
+    <section>
+      <h2>8. Direitos do Usuário (LGPD e GDPR)</h2>
+      <p>Em conformidade com a LGPD (Brasil) e o GDPR (União Europeia), você tem direito a:</p>
+      <ul>
+        <li><strong>Acesso:</strong> confirmar se tratamos seus dados e obter cópia dos dados que mantemos sobre você.</li>
+        <li><strong>Correção:</strong> corrigir dados incompletos, desatualizados ou incorretos.</li>
+        <li><strong>Exclusão:</strong> solicitar a exclusão dos seus dados pessoais, nos termos da lei (sujeito a obrigações legais ou legítimas de retenção).</li>
+        <li><strong>Portabilidade:</strong> receber seus dados em formato estruturado e de uso corrente, quando aplicável.</li>
+        <li><strong>Revogação do consentimento:</strong> quando o tratamento for baseado em consentimento, você pode revogá-lo a qualquer momento, sem que isso comprometa a licitude do tratamento anterior.</li>
+        <li><strong>Oposição e restrição:</strong> em casos previstos na lei, opor-se a determinado tratamento ou solicitar sua limitação.</li>
+        <li><strong>Reclamação:</strong> apresentar reclamação perante a autoridade de proteção de dados (ANPD no Brasil, ou autoridade competente no seu país).</li>
+      </ul>
+      <p>
+        Para exercer qualquer um desses direitos, utilize o e-mail <strong><a href="mailto:caioacosta4@gmail.com">caioacosta4@gmail.com</a></strong>.
+        Responderemos em prazo compatível com a legislação aplicável (por exemplo, prazos da LGPD e do GDPR).
+      </p>
+    </section>
+
+    <section>
+      <h2>9. Segurança</h2>
+      <p>
+        Adotamos medidas técnicas e organizacionais para proteger seus dados contra acesso não
+        autorizado, alteração, divulgação ou destruição, incluindo uso de autenticação segura
+        (Firebase), comunicação com nossa API e armazenamento em ambiente controlado.
+      </p>
+    </section>
+  </main>
+
+  <footer>
+    <p>&copy; 2026 DoIt Tracker. Todos os direitos reservados.</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
